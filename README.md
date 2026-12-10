@@ -8,7 +8,7 @@ Visit [Manila RoadSafe & Dispatch](https://ojt-capstone.vercel.app/). The web ap
 
 ## Download the Windows app
 
-Download the [Windows installer](https://github.com/WBDillague/Manila-RoadSafe-Downloads/releases/latest/download/Manila%20RoadSafe%20%26%20Dispatch%20Setup%201.0.0.exe), open it, and follow the installer steps. You do not need Node.js or Visual Studio Code to install it.
+Download the [Windows installer](https://github.com/WBDillague/Manila-RoadSafe-Downloads/releases/latest/download/Manila%20RoadSafe%20%26%20Dispatch%20Setup%201.0.1.exe), open it, and follow the installer steps. You do not need Node.js or Visual Studio Code to install it.
 
 The installer is not code-signed. Windows may show a security warning because it cannot confirm the publisher. Only install it if you trust the source; do not bypass a warning that says the file is unsafe.
 
